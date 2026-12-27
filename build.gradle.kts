@@ -12,6 +12,7 @@ plugins {
 group = "io.github.sgtsilvio"
 
 metadata {
+    moduleName = "$group.gradle.oci.junit.jupiter"
     readableName = "Integration of gradle-oci and junit-jupiter"
     description = "Integration of gradle-oci and junit-jupiter"
     license {
@@ -36,6 +37,7 @@ java {
 kotlin {
     jvmToolchain(25)
     coreLibrariesVersion = "2.0.21"
+    compilerOptions.moduleName = metadata.moduleName
 }
 
 tasks.compileKotlin {
