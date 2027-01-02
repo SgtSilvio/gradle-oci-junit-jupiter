@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.9.0
+
+_2027-01-02_
+
+### ℹ️ Miscellaneous
+- Updated dependencies
+- Downgrade `kotlin-stdlib` to latest 2.0 version as target is still Kotlin 2.0
+- Kotlin module name changed from `gradle-oci-junit-jupiter` to `org.sgtsilvio.gradle.oci.junit.jupiter`
+
+
 ## 0.8.0
 
 _2025-10-26_
